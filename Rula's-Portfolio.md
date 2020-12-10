@@ -11,3 +11,6 @@ Here is my documentation
 | col1 text | col2 text | col3 text |
 
 ![This is a cat](https://github.com/Rula82/FirstTry-Rula/blob/main/GitHub.jpg)
+
+
+[rula.hallak8@gmail.com](mailto:rula.hallak8@gmail.com)
