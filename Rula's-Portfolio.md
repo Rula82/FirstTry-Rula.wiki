@@ -1,3 +1,7 @@
+# Table of Contents 
+1. [Title 1](#Rula-Rula)
+
+
 # Title of my document
 ## Sub-title
 Here is my documentation
